@@ -10,6 +10,7 @@
             Name         = $InputObject.EventName
             Type         = $InputObject.EventType
             Author       = $InputObject.Author
+            AuthorEmail  = $InputObject.AuthorEmail
             AffectedItem = $InputObject.AffectedItem
             Details      = $InputObject.EventDetails
             CreatedAt    = $InputObject.Timestamp | ConvertTo-DateTime
