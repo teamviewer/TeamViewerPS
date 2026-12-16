@@ -41,6 +41,7 @@
 - Separates role retrieval from available role permission retrieval by moving permissions to `Get-TeamViewerRolePermission`.
 - Standardizes entity parameter aliases across cmdlets, adding `Id`, singular `<Entity>Id`, plural `<Entity>Ids`, and bare entity-noun aliases where applicable.
 - Renames parameter set names to describe their purpose, using `By<Entity>Id` for single-entity lookups, `List` for list queries, and `ByParameters`/`ByProperties` for property mutations.
+- Exposes the `AuthorEmail` property in audit event output.
 
 ### Fixed
 
